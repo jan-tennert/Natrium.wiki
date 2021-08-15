@@ -1,6 +1,6 @@
-Introduction:
+# Introduction:
 - [Home](https://github.com/jan-tennert/Natrium/wiki)
 - [CommandHandler](https://github.com/jan-tennert/Natrium/CommandHandler)
 
-Interactions:
+# Interactions:
 - [SlashCommands](https://github.com/jan-tennert/Natrium/wiki/SlashCommands)
