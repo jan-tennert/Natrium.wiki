@@ -1,8 +1,9 @@
-To enable Natrium on your project, just call `enableNatrium` on your JDA instance (Otherwise, some things will be broken).
+To enable Natrium on your project, just call `enableNatrium` on your JDABuilder (Otherwise, some things will be broken).
 
 ```kotlin
-val jda = ...
-jda.enableNatrium()
+val jda = JDABuilder.createDefault("")
+    .enableNatrium()
+    .build()
 ```
 
 Then you can start off using the new cool features, like:
