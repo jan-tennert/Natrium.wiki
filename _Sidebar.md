@@ -1,8 +1,10 @@
 # General:
 - [Home](https://github.com/jan-tennert/Natrium/wiki)
-- [CommandHandler](https://github.com/jan-tennert/Natrium/wiki/CommandHandler)
-- [ErrorHandler](https://github.com/jan-tennert/Natrium/wiki/ErrorHandler)
-- [ButtonPaginator](https://github.com/jan-tennert/Natrium/wiki/ButtonPaginator)
+- [Command Handler](https://github.com/jan-tennert/Natrium/wiki/CommandHandler)
+- [Error Handler](https://github.com/jan-tennert/Natrium/wiki/ErrorHandler)
+- [Button Paginator](https://github.com/jan-tennert/Natrium/wiki/ButtonPaginator)
 
 # Interactions:
 - [SlashCommands](https://github.com/jan-tennert/Natrium/wiki/SlashCommands)
+- [Buttons](https://github.com/jan-tennert/Natrium/wiki/Buttons)
+- [Selection Menus](https://github.com/jan-tennert/Natrium/wiki/SelectionMenus)
