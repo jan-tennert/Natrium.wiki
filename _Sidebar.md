@@ -6,5 +6,4 @@
 
 # Interactions:
 - [SlashCommands](https://github.com/jan-tennert/Natrium/wiki/SlashCommands)
-- [Buttons](https://github.com/jan-tennert/Natrium/wiki/Buttons)
-- [Selection Menus](https://github.com/jan-tennert/Natrium/wiki/SelectionMenus)
+- [Buttons and Selection Menus](https://github.com/jan-tennert/Natrium/wiki/Components)
