@@ -10,7 +10,7 @@ commandHandler.finish()
 
 Let's create the command variable. There are two ways: The class way or the type safe way:
 
-Type safe way:
+Builder way:
 ```kotlin
 val command = slashCommand {
 
