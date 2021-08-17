@@ -2,7 +2,7 @@ A button paginator can be pretty useful when you have something which doesn't fi
 
 ```kotlin
 val channel = ...
-val paginator = channel.sendPaginator(20) { builder, page -> //this lambda will be run everytime the page has been changed.
+val paginator = channel.createPaginator(20) { builder, page -> //this lambda will be run everytime the page has been changed.
     builder.content = "Page: $page" //You can also easily add your own buttons or selection menus (you can also see them in the wiki):
     builder.addActionRow { 
         dangerButton(generateId(), label = "Button") {
@@ -10,7 +10,7 @@ val paginator = channel.sendPaginator(20) { builder, page -> //this lambda will 
         }
     }
 }
-paginator.build().queue()
+channel.sendMessage(paginator.build()).queue()
 ```
 This will look like that:\
 ![](https://i.imgur.com/jyLsJth.gif)
