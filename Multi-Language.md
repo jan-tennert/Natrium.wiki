@@ -11,7 +11,7 @@ kick.user = User %s was kicked from the server! Reason: %s
 To setup you have to create a translation manager with the name of the folder you created before:
 ```kotlin
 val translationManager = TranslatorManager("test") //Create translation manager
-commandHandler.translationManager = translationManager //Set the translation manager in
+commandHandler.translationManager = translationManager //Set the translation manager in the command handler
 GuildManager.defaultLanguage = translationManager["en_US"] //Set the default language
 ```
 
