@@ -25,7 +25,7 @@ channel.sendMessage(translatable("kick.user", guild, user.name, reason))
 
 To change the language from the guild just call
 ```kotlin
-guild.language = translationManager["language]
+guild.language = translationManager["language"]
 ```
 
 If you use a database to store the languages call
