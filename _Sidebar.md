@@ -8,3 +8,6 @@
 # Interactions:
 - [SlashCommands](https://github.com/jan-tennert/Natrium/wiki/SlashCommands)
 - [Buttons and Selection Menus](https://github.com/jan-tennert/Natrium/wiki/Components)
+
+# Multi Language
+- [Multi-Language](https://github.com/jan-tennert/Natrium/wiki/Multi-Language)
