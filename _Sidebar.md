@@ -3,6 +3,7 @@
 - [Command Handler](https://github.com/jan-tennert/Natrium/wiki/CommandHandler)
 - [Error Handler](https://github.com/jan-tennert/Natrium/wiki/ErrorHandler)
 - [Button Paginator](https://github.com/jan-tennert/Natrium/wiki/ButtonPaginator)
+- [JDA Builder](https://github.com/jan-tennert/Natrium/wiki/JDABuilder)
 
 # Interactions:
 - [SlashCommands](https://github.com/jan-tennert/Natrium/wiki/SlashCommands)
